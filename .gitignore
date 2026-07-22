@@ -1,5 +1,4 @@
 build/
 dist/
 nbproject/private/
-*.properties
-!*.properties.example
+src/db.properties
