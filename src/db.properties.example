@@ -1,7 +1,0 @@
-
-# Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
-# Click nbfs://nbhost/SystemFileSystem/Templates/Other/properties.properties to edit this template
-db.url=jdbc:mysql://localhost:3306/farmacia_db?useUnicode=true&characterEncoding=UTF-8
-db.user=root
-db.password=PON_AQUI_TU_CONTRASEÑA
-
