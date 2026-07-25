@@ -1,21 +1,15 @@
 UNIVERSIDAD INTERNACIONAL SAN ISIDRO LABRADOR
-
 Programación IV
-
 Proyecto Final - Sistema de Inventario de Medicamentos (Farmacia)
 
 Profesor:
-
 José Andrés Jiménez Zamora
 
 Estudiantes:
 
 • Breyner Mora Jiménez
-
 • Joselyne Rodríguez Bonilla
-
 • Pamela María Montiel Serrano
-
 • Jason Ortiz Tenorio
 
 
