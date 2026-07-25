@@ -1,16 +1,21 @@
 UNIVERSIDAD INTERNACIONAL SAN ISIDRO LABRADOR
+
 Programación IV
-Proyecto Final - Sistema de Inventario de Medicamentos (Farmacia)
+
+Proyecto Final
+Sistema de Inventario de Medicamentos (Farmacia)
 
 Profesor:
 José Andrés Jiménez Zamora
 
 Estudiantes:
-
 • Breyner Mora Jiménez
 • Joselyne Rodríguez Bonilla
 • Pamela María Montiel Serrano
 • Jason Ortiz Tenorio
+
+Año:
+2026
 
 
 SISTEMA DE INVENTARIO DE MEDICAMENTOS
@@ -57,14 +62,14 @@ src/
 ├── Presentacion
 │   └── MainFrame.java
 │
-├── modelo
+├── Modelo
 │   └── Medicamento.java
 │
-├── negocio
+├── Negocio
 │   ├── MedicamentoNegocio.java
 │   └── MedicamentoException.java
 │
-├── datos
+├── Datos
 │   └── MedicamentoDAO.java
 │
 └── Prueba.java
@@ -94,7 +99,7 @@ Cómo ejecutar el proyecto
 
 Excepciones implementadas
 
-- MedicamentoException
+- MedicamentoException.
 
 Buenas prácticas aplicadas
 
@@ -108,19 +113,3 @@ Buenas prácticas aplicadas
 Control de versiones
 
 El proyecto fue desarrollado utilizando Git y GitHub mediante ramas de trabajo para cada integrante del equipo.
-
-Autores
-
-Breyner Mora Jiménez
-Joselyne Rodríguez Bonilla
-Pamela María Montiel Serrano
-Jason Ortiz Tenorio
-
-Profesor
-
-José Andrés Jiménez Zamora
-
-Universidad Internacional San Isidro Labrador
-Escuela de Ingeniería de Sistemas
-Programación IV
-2026
