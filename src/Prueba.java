@@ -1,12 +1,3 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-
-/**
- *
- * @author HP
- */
 import datos.MedicamentoDAO;
 import modelo.Medicamento;
 import java.sql.SQLException;
@@ -18,24 +9,36 @@ import java.util.List;
  * No forma parte de las capas oficiales del proyecto.
  */
 public class Prueba {
-
     public static void main(String[] args) {
         MedicamentoDAO dao = new MedicamentoDAO();
-
         try {
+            // 1. Agregar
             Medicamento m = new Medicamento(
-                    "MED002", "Ibuprofeno", "Antiinflamatorio",
-                    30, 3.75, "20/06/2027"
+                    "MED003", "Loratadina 10mg", "Antialérgico",
+                    30, 1800.00, "10/08/2027"
             );
-
             dao.agregar(m);
-            System.out.println("Medicamento agregado correctamente");
+            System.out.println("1) Agregado correctamente");
 
-            List<Medicamento> lista = dao.listar();
-            System.out.println("Medicamentos en la base de datos:");
-            for (Medicamento med : lista) {
-                System.out.println(med);
+            // 2. Listar
+            System.out.println("2) Lista completa:");
+            for (Medicamento med : dao.listar()) {
+                System.out.println("   " + med);
             }
+
+            // 3. Buscar por ID
+            Medicamento encontrado = dao.buscarPorId("MED003");
+            System.out.println("3) Buscado por ID: " + encontrado);
+
+            // 4. Actualizar
+            encontrado.setCantidad(45);
+            encontrado.setPrecio(1950.00);
+            dao.actualizar(encontrado);
+            System.out.println("4) Actualizado. Nuevo valor: " + dao.buscarPorId("MED003"));
+
+            // 5. Eliminar
+            dao.eliminar("MED003");
+            System.out.println("5) Eliminado. ¿Sigue existiendo? " + dao.buscarPorId("MED003"));
 
         } catch (SQLException e) {
             System.out.println("Error de conexión o SQL: " + e.getMessage());
