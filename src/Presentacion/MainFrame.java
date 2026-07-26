@@ -750,12 +750,8 @@ public class MainFrame extends JFrame {
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> {
 
-            try {
-                UIManager.setLookAndFeel(
-                        UIManager
-                                .getSystemLookAndFeelClassName()
-                );
-
+            try{
+                UIManager.setLookAndFeel("Javax.swing.plaf.nimbus.NimbusLookAndFeel");
             } catch (Exception ignored) {
             }
 
